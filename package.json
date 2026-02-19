@@ -1,0 +1,39 @@
+{
+  "name": "mcp-chat-visualizer",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-chat-visualizer": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "start:stdio": "node dist/index.js",
+    "dev": "npm run build && npm start"
+  },
+  "keywords": ["mcp", "chat", "visualizer", "mindmap", "model-context-protocol", "cloudflare-workers"],
+  "author": "",
+  "license": "ISC",
+  "description": "MCP server that visualizes conversations as hierarchical mind maps",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asif-nvc/mcp-chat-visualizer.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241230.0",
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.0.0"
+  }
+}
